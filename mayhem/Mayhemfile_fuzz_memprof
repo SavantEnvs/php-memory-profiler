@@ -1,0 +1,9 @@
+project: savantenvs/php-memory-profiler
+target: fuzz_memprof
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_memprof/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_memprof
+    libfuzzer: true
+    timeout: 10
